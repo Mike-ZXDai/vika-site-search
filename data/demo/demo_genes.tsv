@@ -1,0 +1,5 @@
+#chrom	start	end	symbol
+demo_chr	300000	340000	DEMOG1
+demo_chr	1100000	1200000	DEMOONC1
+demo_chr	1640000	1660000	DEMOG2
+demo_chr	1900000	1950000	DEMOTSG1

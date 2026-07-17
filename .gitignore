@@ -1,0 +1,30 @@
+# Reference data — large and re-downloadable, never commit (see README)
+*.fa
+*.fa.gz
+*.fasta
+*.2bit
+refGene.txt.gz
+refseq.txt.gz
+
+# Licensed third-party data — MUST NOT be redistributed
+cancerGeneList.tsv
+
+# Results — may contain candidate loci
+*.csv
+*.xlsx
+*.tsv
+!data/demo/demo_genes.tsv
+!data/demo/demo_oncogenes.tsv
+
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
